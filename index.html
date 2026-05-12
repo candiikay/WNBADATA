@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta name="wnba-grow" content="beyond-the-waterline" />
+    <title>Beyond the Waterline — Women’s basketball, 1972–2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-wnba-grow="beyond-the-waterline" data-era="1970s">
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="experience" id="experience">
+      <header class="topbar">
+        <a class="topbar__home" href="#experience" title="Back to top">
+          <h1 class="topbar__home-text" id="masthead-heading">Beyond the Waterline</h1>
+        </a>
+
+        <div class="topbar__center">
+          <p class="topbar__eyebrow">Women’s basketball · 1972–2026</p>
+        </div>
+
+        <div class="topbar__actions">
+          <div
+            class="topbar-popover"
+            id="aboutPopoverWrap"
+            data-about-popover=""
+          >
+            <button
+              type="button"
+              class="topbar__chip"
+              id="aboutTrigger"
+              aria-expanded="false"
+              aria-controls="aboutPopoverPanel"
+              aria-haspopup="dialog"
+              aria-label="What this is. Opens guide; on desktop, hover or click to pin."
+              title="What this is (desktop: hover; click to pin)"
+            >
+              <span class="topbar__chip-icon" aria-hidden="true">i</span>
+              <span class="topbar__chip-text">What this is</span>
+            </button>
+            <div
+              class="header-popover"
+              id="aboutPopoverPanel"
+              role="dialog"
+              aria-modal="false"
+              aria-labelledby="about-popover-title"
+              hidden
+            >
+              <p id="about-popover-title" class="header-popover__title">What this is</p>
+              <div class="header-popover__sections">
+                <section class="header-popover__section">
+                  <h2 class="header-popover__h">The premise</h2>
+                  <p class="header-popover__p">
+                    Women’s basketball, 1972 to 2026 — the games, the pushback, the money, and what
+                    finally broke the surface. One year at a time, with the numbers and the context
+                    the box score leaves out.
+                  </p>
+                </section>
+                <section class="header-popover__section">
+                  <h2 class="header-popover__h">How to move through it</h2>
+                  <p class="header-popover__p">
+                    Scroll the <strong>timeline rail</strong> (down for later years) or drag the
+                    <strong>vertical year track</strong>. The year,
+                    the headline metrics, and the story move together. Three tabs —
+                    <strong>Crossover</strong>, <strong>Opposition</strong>,
+                    <strong>Five threads</strong> — open culture, documented pushback, and the five
+                    institutional threads (policy, media, league, capital, on-court) pulling on
+                    the game.
+                  </p>
+                </section>
+                <section class="header-popover__section">
+                  <h2 class="header-popover__h">A note on the numbers</h2>
+                  <p class="header-popover__p">
+                    Viewership and attendance are league-level averages. The salary figure is the
+                    WNBA’s <strong>contract maximum</strong> under the current CBA — not what a
+                    typical player takes home. Recent seasons are sometimes
+                    <strong>estimates or projections</strong> while official numbers settle.
+                  </p>
+                </section>
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="topbar__chip topbar__chip--ghost"
+            id="sourcesTrigger"
+            aria-haspopup="dialog"
+            aria-controls="sourcesDialog"
+            aria-label="Sources — methodology and citations"
+          >
+            Sources
+          </button>
+        </div>
+      </header>
+
+      <section class="scrolly-engine" id="scrollyEngine" aria-label="Timeline experience">
+        <p class="visually-hidden" id="scrollyEngineLabel">
+          Timeline navigation. Scroll down the rail or drag the vertical year track; the detail panel
+          updates in sync.
+        </p>
+
+        <div class="experience__split">
+          <div class="timeline-rail">
+            <div
+              class="scrolly-engine__scroll-host"
+              id="timelineScrollHost"
+              tabindex="0"
+              role="region"
+              aria-labelledby="scrollyEngineLabel timeline-heading"
+            >
+              <div class="scrolly-engine__inner" id="scrollyScrollInner">
+                <div class="scrolly-engine__sticky" id="scrollySticky">
+                  <div class="year-portal" aria-hidden="true">
+                    <span class="year-portal__ghost" id="yearPortalGhost">1972</span>
+                    <span class="year-portal__face" id="yearPortalFace">1972</span>
+                  </div>
+
+                  <section class="timeline timeline--primary" aria-labelledby="timeline-heading">
+                    <div class="timeline__header">
+                      <h2 id="timeline-heading" class="timeline__title">Timeline</h2>
+                      <p
+                        class="timeline__readout visually-hidden"
+                        id="timelineYearReadout"
+                        aria-live="polite"
+                      >
+                        1972
+                      </p>
+                    </div>
+                    <p class="timeline__hint">
+                      Scroll <strong>down this rail</strong> or drag the <strong>vertical track</strong>.
+                      Dots mark policy, media, NIL, capital, and on-court beats; <strong>chips</strong> jump to the
+                      major visibility milestones. The detail panel follows.
+                    </p>
+                    <div class="timeline__vertical-range">
+                      <span class="timeline__tick timeline__tick--start">1972</span>
+                      <div class="timeline-track" id="timelineTrack">
+                        <svg
+                          class="timeline-track__waterline"
+                          id="timelineWaterline"
+                          viewBox="0 0 100 100"
+                          preserveAspectRatio="none"
+                          aria-hidden="true"
+                        ></svg>
+                        <div class="timeline-fill" id="timelineFill"></div>
+                        <div
+                          class="timeline-track__milestones"
+                          id="timelineMilestones"
+                          role="presentation"
+                        ></div>
+                        <div class="timeline-thumb" id="timelineThumb" aria-hidden="true"></div>
+                        <div class="timeline-track__slider-slot">
+                          <input
+                            type="range"
+                            id="yearSlider"
+                            min="1972"
+                            max="2026"
+                            step="0.05"
+                            value="1972"
+                            aria-valuetext="1972"
+                            aria-labelledby="timeline-heading"
+                          />
+                        </div>
+                      </div>
+                      <span class="timeline__tick timeline__tick--end">2026</span>
+                      <div
+                        class="timeline-milestone-chips"
+                        id="timelineMilestoneChips"
+                        role="toolbar"
+                        aria-label="Jump to visibility milestones"
+                      ></div>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-panel" id="detailPanel">
+            <section class="metrics-shelf" aria-label="Key metrics for selected year">
+              <div class="metrics-band" id="metricsRow">
+                <article class="metric metric--data-a" data-metric="viewership">
+                  <span class="metric__label">Viewership</span>
+                  <div class="metric__spark">
+                    <svg viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="metric__path" fill="none" stroke-width="1.2" d="" />
+                    </svg>
+                    <span class="metric__dot" aria-hidden="true"></span>
+                  </div>
+                  <strong class="metric__value" id="metricViewers">—</strong>
+                  <span class="metric__sub">TV viewers per WNBA game</span>
+                </article>
+                <article class="metric metric--data-b" data-metric="attendance">
+                  <span class="metric__label">Attendance</span>
+                  <div class="metric__spark">
+                    <svg viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="metric__path" fill="none" stroke-width="1.2" d="" />
+                    </svg>
+                    <span class="metric__dot" aria-hidden="true"></span>
+                  </div>
+                  <strong class="metric__value" id="metricAttendance">—</strong>
+                  <span class="metric__sub">Fans per WNBA game</span>
+                </article>
+                <article class="metric metric--data-c" data-metric="salary">
+                  <span class="metric__label">Top salary</span>
+                  <div class="metric__spark">
+                    <svg viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="metric__path" fill="none" stroke-width="1.2" d="" />
+                    </svg>
+                    <span class="metric__dot" aria-hidden="true"></span>
+                  </div>
+                  <strong class="metric__value" id="metricSalary">—</strong>
+                  <span class="metric__sub">WNBA max under CBA</span>
+                </article>
+                <article class="metric metric--data-d" data-metric="participation">
+                  <span class="metric__label">Pipeline</span>
+                  <div class="metric__spark">
+                    <svg viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true">
+                      <path class="metric__path" fill="none" stroke-width="1.2" d="" />
+                    </svg>
+                    <span class="metric__dot" aria-hidden="true"></span>
+                  </div>
+                  <strong class="metric__value" id="metricGirls">—</strong>
+                  <span class="metric__sub">U.S. high school girls (NFHS, thousands)</span>
+                </article>
+              </div>
+            </section>
+
+            <section class="narrative-stack" aria-label="Story for the selected year">
+              <div class="splash narrative-stack__splash" id="yearSplash">
+                <p class="splash__head" id="splashHeadline">A new legal floor</p>
+                <p class="splash__body" id="splashBody">
+                  Title IX cracks the door. The pipelines start to widen — slowly, then steadily.
+                </p>
+              </div>
+
+              <div class="deep-dive" id="deepDive">
+                <div class="deep-dive__tabs" role="tablist" aria-label="More detail for this year">
+                  <button
+                    type="button"
+                    class="deep-dive__tab"
+                    role="tab"
+                    id="deepTabCrossover"
+                    data-deep-tab="crossover"
+                    aria-selected="true"
+                    aria-controls="deepPanelCrossover"
+                  >
+                    Crossover
+                  </button>
+                  <button
+                    type="button"
+                    class="deep-dive__tab"
+                    role="tab"
+                    id="deepTabOpposition"
+                    data-deep-tab="opposition"
+                    aria-selected="false"
+                    aria-controls="deepPanelOpposition"
+                    tabindex="-1"
+                  >
+                    Opposition
+                  </button>
+                  <button
+                    type="button"
+                    class="deep-dive__tab"
+                    role="tab"
+                    id="deepTabLenses"
+                    data-deep-tab="lenses"
+                    aria-selected="false"
+                    aria-controls="deepPanelLenses"
+                    tabindex="-1"
+                  >
+                    Five threads
+                  </button>
+                </div>
+
+                <div class="deep-dive__panels">
+                  <div
+                    class="deep-dive__panel"
+                    id="deepPanelCrossover"
+                    role="tabpanel"
+                    aria-labelledby="deepTabCrossover"
+                    data-deep-panel="crossover"
+                  >
+                    <section
+                      class="crossover-wire crossover-wire--embedded"
+                      id="crossoverWire"
+                      aria-label="Crossover — culture, fashion, and brand for this year"
+                    >
+                      <div class="crossover-wire__head">
+                        <div class="crossover-wire__title-group">
+                          <h3 class="crossover-wire__title">Crossover wire</h3>
+                          <p class="crossover-wire__sub">Where the game met fashion, brand, and culture.</p>
+                        </div>
+                        <div class="crossover-wire__meta">
+                          <span class="crossover-wire__year" id="crossoverYearTag" hidden>1972</span>
+                          <span class="crossover-wire__live" id="crossoverLiveTag" hidden>
+                            <span class="crossover-wire__live-dot" aria-hidden="true"></span>
+                            Live news
+                          </span>
+                          <span class="crossover-wire__count" id="crossoverCount">—</span>
+                        </div>
+                      </div>
+                      <div class="crossover-wire__viewport" id="crossoverViewport">
+                        <article class="crossover-card" id="crossoverCard" data-state="empty">
+                          <header class="crossover-card__top">
+                            <span class="crossover-card__pill" id="crossoverPill">CULTURE</span>
+                            <span class="crossover-card__year" id="crossoverCardYear">—</span>
+                          </header>
+                          <p class="crossover-card__headline" id="crossoverHeadline">
+                            Pick a year — the crossover moments roll from here.
+                          </p>
+                          <p class="crossover-card__blurb" id="crossoverBlurb"></p>
+                          <footer class="crossover-card__foot">
+                            <span class="crossover-card__person" id="crossoverPerson"></span>
+                            <button
+                              type="button"
+                              class="crossover-card__link"
+                              id="crossoverReadMore"
+                              aria-haspopup="dialog"
+                              aria-controls="readMoreDialog"
+                              hidden
+                            >
+                              Read more →
+                            </button>
+                          </footer>
+                        </article>
+                        <div class="crossover-wire__dots" id="crossoverDots" aria-hidden="true"></div>
+                      </div>
+                    </section>
+                  </div>
+
+                  <div
+                    class="deep-dive__panel"
+                    id="deepPanelOpposition"
+                    role="tabpanel"
+                    aria-labelledby="deepTabOpposition"
+                    data-deep-panel="opposition"
+                    hidden
+                  >
+                    <section
+                      class="opposition-wire opposition-wire--embedded"
+                      id="oppositionWire"
+                      aria-label="Opposition — pushback and dismissals for this year"
+                    >
+                      <div class="opposition-wire__head">
+                        <div class="opposition-wire__title-group">
+                          <h3 class="opposition-wire__title">Opposition</h3>
+                          <p class="opposition-wire__sub">
+                            Columns, broadcasts, lawsuits, dismissals — on the record.
+                          </p>
+                        </div>
+                        <div class="opposition-wire__meta">
+                          <span class="opposition-wire__year" id="oppositionYearTag" hidden>1972</span>
+                          <span class="opposition-wire__count" id="oppositionCount">—</span>
+                        </div>
+                      </div>
+                      <div class="opposition-wire__viewport" id="oppositionViewport">
+                        <article class="opposition-card" id="oppositionCard" data-state="empty">
+                          <header class="opposition-card__top">
+                            <span class="opposition-card__pill">OPPOSITION</span>
+                            <span class="opposition-card__year" id="oppositionCardYear">—</span>
+                          </header>
+                          <p class="opposition-card__headline" id="oppositionHeadline">
+                            Pick a year — the on-record pushback shows up here.
+                          </p>
+                          <p class="opposition-card__note" id="oppositionNote"></p>
+                          <figure class="opposition-card__tweet" id="oppositionTweet" hidden>
+                            <img
+                              class="opposition-card__tweet-img"
+                              id="oppositionTweetImg"
+                              src=""
+                              alt=""
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <figcaption class="opposition-card__tweet-cap" id="oppositionTweetCap"></figcaption>
+                          </figure>
+                          <footer class="opposition-card__foot">
+                            <span class="opposition-card__source" id="oppositionSource"></span>
+                          </footer>
+                        </article>
+                        <div class="opposition-wire__dots" id="oppositionDots" aria-hidden="true"></div>
+                      </div>
+                    </section>
+                  </div>
+
+                  <div
+                    class="deep-dive__panel"
+                    id="deepPanelLenses"
+                    role="tabpanel"
+                    aria-labelledby="deepTabLenses"
+                    data-deep-panel="lenses"
+                    hidden
+                  >
+                    <section
+                      class="stage lenses-panel"
+                      id="stage"
+                      aria-label="Policy, media, league, investments, on-court"
+                    >
+                      <p class="lenses-panel__hint">
+                        The same year, five threads — policy, media, league, capital, on-court. Choose a
+                        tab below, or focus the tab row and use ← → to switch threads (Home / End jump to
+                        the first or last).
+                      </p>
+                      <div class="lenses-thread-tabs" id="lensesThreadTabs">
+                        <div
+                          class="lenses-thread-tabs__list"
+                          role="tablist"
+                          aria-label="Threads for the selected year"
+                        >
+                          <button
+                            type="button"
+                            class="lenses-thread-tabs__tab"
+                            role="tab"
+                            id="threadTabPolicy"
+                            data-thread-tab="policy"
+                            aria-selected="true"
+                            aria-controls="threadPanelPolicy"
+                            tabindex="0"
+                          >
+                            Policy
+                          </button>
+                          <button
+                            type="button"
+                            class="lenses-thread-tabs__tab"
+                            role="tab"
+                            id="threadTabMedia"
+                            data-thread-tab="media"
+                            aria-selected="false"
+                            aria-controls="threadPanelMedia"
+                            tabindex="-1"
+                          >
+                            Media
+                          </button>
+                          <button
+                            type="button"
+                            class="lenses-thread-tabs__tab"
+                            role="tab"
+                            id="threadTabLeague"
+                            data-thread-tab="league"
+                            aria-selected="false"
+                            aria-controls="threadPanelLeague"
+                            tabindex="-1"
+                          >
+                            League
+                          </button>
+                          <button
+                            type="button"
+                            class="lenses-thread-tabs__tab"
+                            role="tab"
+                            id="threadTabInvestments"
+                            data-thread-tab="investments"
+                            aria-selected="false"
+                            aria-controls="threadPanelInvestments"
+                            tabindex="-1"
+                          >
+                            Investments
+                          </button>
+                          <button
+                            type="button"
+                            class="lenses-thread-tabs__tab"
+                            role="tab"
+                            id="threadTabOncourt"
+                            data-thread-tab="oncourt"
+                            aria-selected="false"
+                            aria-controls="threadPanelOncourt"
+                            tabindex="-1"
+                          >
+                            On-court
+                          </button>
+                        </div>
+                        <div class="lenses-thread-tabs__panels">
+                          <div
+                            class="lenses-thread-tabs__panel"
+                            id="threadPanelPolicy"
+                            role="tabpanel"
+                            data-thread-panel="policy"
+                            aria-labelledby="threadTabPolicy"
+                          >
+                            <div class="system-node" id="systemNodePolicy">
+                              <span class="system-node__year">1972</span>
+                              <p class="system-node__text">Title IX opens doors.</p>
+                            </div>
+                          </div>
+                          <div
+                            class="lenses-thread-tabs__panel"
+                            id="threadPanelMedia"
+                            role="tabpanel"
+                            data-thread-panel="media"
+                            aria-labelledby="threadTabMedia"
+                            hidden
+                          >
+                            <div class="system-node" id="systemNodeMedia">
+                              <span class="system-node__year">2009</span>
+                              <p class="system-node__text">National coverage expands.</p>
+                            </div>
+                          </div>
+                          <div
+                            class="lenses-thread-tabs__panel"
+                            id="threadPanelLeague"
+                            role="tabpanel"
+                            data-thread-panel="league"
+                            aria-labelledby="threadTabLeague"
+                            hidden
+                          >
+                            <div class="system-node" id="systemNodeLeague">
+                              <span class="system-node__year">1997</span>
+                              <p class="system-node__text">The WNBA takes the floor.</p>
+                            </div>
+                          </div>
+                          <div
+                            class="lenses-thread-tabs__panel"
+                            id="threadPanelInvestments"
+                            role="tabpanel"
+                            data-thread-panel="investments"
+                            aria-labelledby="threadTabInvestments"
+                            hidden
+                          >
+                            <div class="system-node" id="systemNodeInvestments">
+                              <span class="system-node__year">1996</span>
+                              <p class="system-node__text">Capital enters the women’s game.</p>
+                            </div>
+                          </div>
+                          <div
+                            class="lenses-thread-tabs__panel"
+                            id="threadPanelOncourt"
+                            role="tabpanel"
+                            data-thread-panel="oncourt"
+                            aria-labelledby="threadTabOncourt"
+                            hidden
+                          >
+                            <div class="system-node" id="systemNodePerformance">
+                              <span class="system-node__year">1997</span>
+                              <p class="system-node__text">Game records &amp; firsts (see performance sheet).</p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </section>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="sources-dialog" id="sourcesDialog" aria-labelledby="sources-dialog-title">
+      <div class="sources-dialog__panel">
+        <button type="button" class="sources-dialog__close" id="sourcesDialogClose" aria-label="Close">
+          ×
+        </button>
+        <h2 id="sources-dialog-title" class="sources-dialog__title">Sources</h2>
+        <p class="sources-dialog__lead">
+          Public statistics, reported league and broadcast figures, and original research form the
+          backbone. Crossover and Opposition entries are hand-picked and summarized; recent years
+          may pull in live headlines alongside the archival work. Citations live on the individual
+          cards and in the project’s data files for anyone auditing a specific number.
+        </p>
+        <p class="sources-dialog__credit">Research &amp; build — Candace Stewart</p>
+      </div>
+    </dialog>
+
+    <dialog class="about-sheet" id="aboutSheet" aria-labelledby="about-sheet-title">
+      <div class="about-sheet__panel">
+        <button type="button" class="about-sheet__close" id="aboutSheetClose" aria-label="Close">
+          ×
+        </button>
+        <h2 id="about-sheet-title" class="about-sheet__title">What this is</h2>
+        <div class="about-sheet__accordion" id="aboutAccordion">
+          <button type="button" class="about-sheet__acc-btn" aria-expanded="true" aria-controls="aboutAccConcept" id="aboutAccConceptBtn">
+            The premise
+          </button>
+          <div class="about-sheet__acc-panel" id="aboutAccConcept" role="region" aria-labelledby="aboutAccConceptBtn">
+            <p>
+              Women’s basketball, 1972 to 2026 — the games, the pushback, the money, and what
+              finally broke the surface. One year at a time, with the numbers and the context the
+              box score leaves out.
+            </p>
+          </div>
+          <button type="button" class="about-sheet__acc-btn" aria-expanded="false" aria-controls="aboutAccRead" id="aboutAccReadBtn">
+            How to move through it
+          </button>
+          <div class="about-sheet__acc-panel" id="aboutAccRead" role="region" aria-labelledby="aboutAccReadBtn" hidden>
+            <p>
+              Scroll the <strong>timeline rail</strong> (down for later years) or drag the
+              <strong>vertical year track</strong>. The year, the headline metrics, and the story move
+              together. Three tabs —
+              <strong>Crossover</strong>, <strong>Opposition</strong>,
+              <strong>Five threads</strong> — open culture, documented pushback, and the five
+              institutional threads (policy, media, league, capital, on-court) pulling on the game.
+            </p>
+          </div>
+          <button type="button" class="about-sheet__acc-btn" aria-expanded="false" aria-controls="aboutAccData" id="aboutAccDataBtn">
+            A note on the numbers
+          </button>
+          <div class="about-sheet__acc-panel" id="aboutAccData" role="region" aria-labelledby="aboutAccDataBtn" hidden>
+            <p>
+              Viewership and attendance are league-level averages. The salary figure is the WNBA’s
+              <strong>contract maximum</strong> under the current CBA — not what a typical player
+              takes home. Recent seasons are sometimes
+              <strong>estimates or projections</strong> while official numbers settle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <span id="about" class="visually-hidden" tabindex="-1">About anchor</span>
+
+    <dialog class="read-more-dialog" id="readMoreDialog" aria-labelledby="readMoreDialogTitle">
+      <div class="read-more-dialog__panel">
+        <button type="button" class="read-more-dialog__close" id="readMoreDialogClose" aria-label="Close">
+          ×
+        </button>
+        <header class="read-more-dialog__head">
+          <p class="read-more-dialog__pill" id="readMoreDialogPill"></p>
+          <h2 class="read-more-dialog__title" id="readMoreDialogTitle"></h2>
+          <p class="read-more-dialog__meta" id="readMoreDialogMeta"></p>
+        </header>
+        <div class="read-more-dialog__body-wrap">
+          <img class="read-more-dialog__thumb" id="readMoreDialogThumb" alt="" width="320" height="200" hidden />
+          <div class="read-more-dialog__body" id="readMoreDialogBody"></div>
+        </div>
+        <footer class="read-more-dialog__foot">
+          <p class="read-more-dialog__hint" id="readMoreDialogHint" hidden></p>
+          <a
+            class="read-more-dialog__external"
+            id="readMoreDialogExternal"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+            >Open full page in a new tab</a
+          >
+        </footer>
+      </div>
+    </dialog>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

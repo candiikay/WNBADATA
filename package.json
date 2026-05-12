@@ -1,0 +1,11 @@
+{
+  "name": "beyond-the-waterline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "npx --yes serve@14 . --listen 5173",
+    "build:data": "node scripts/build-data.mjs",
+    "build:data:wiki": "node scripts/build-data.mjs --wiki"
+  }
+}
